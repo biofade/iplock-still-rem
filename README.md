@@ -2,7 +2,7 @@
 
 Pure-NumPy `ipLock`, self-contained NumPy/SciPy `STILL-REM`, benchmark evaluation pipelines, and figure-generation code for **Variational free-energy triage and analytical random-energy physics for zero-fit protein binder screening** (`v1.0.0`).
 
-The complete benchmark archive (16,520 scored complexes, 5,350 matched 0.5 Å perturbations, 6,160 five-seed diffusion runs, 1,232 Chai-1 seed-0 runs, 96-candidate IL-6R post-mortem tables, and 600-DPI/vector figures) is hosted on Zenodo at `[Zenodo DOI]`.
+The complete benchmark archive (16,520 scored complexes, 5,350 matched 0.5 Å perturbations, 6,160 five-seed diffusion runs, 1,232 Chai-1 seed-0 runs, 96-candidate IL-6R post-mortem tables, and 600-DPI/vector figures) is hosted on Zenodo at [10.5281/zenodo.25555725](https://doi.org/10.5281/zenodo.25555725).
 
 ## Contents
 
@@ -33,4 +33,4 @@ The quickstart evaluates a bundled example case without hardcoded paths.
 
 - **Code:** MIT License
 - **Benchmark data, tables, figure source data, and figures (Zenodo):** CC BY 4.0
-- Please cite the associated article and the Zenodo archive (`[Zenodo DOI]`).
+- Please cite the associated article and the Zenodo archive ([10.5281/zenodo.25555725](https://doi.org/10.5281/zenodo.25555725)).
