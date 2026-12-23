@@ -1,0 +1,1277 @@
+{
+  "table1a": [
+    {
+      "method": "ipLock",
+      "dev_auprc": 0.4645536898339842,
+      "stability": 0.9930299100180652,
+      "unseen_rescue": [
+        17,
+        20,
+        85.0
+      ],
+      "abg_auprc": 0.5968233251871633,
+      "scorpion_hits10": 4.0,
+      "bindinggym_spearman": 0.640372255315025,
+      "json_free": true,
+      "stability_median": 0.9983093233771266,
+      "stability_n": 45
+    },
+    {
+      "method": "STILL_v2",
+      "dev_auprc": 0.4384181499304418,
+      "stability": 0.9896063281108666,
+      "unseen_rescue": [
+        17,
+        20,
+        85.0
+      ],
+      "abg_auprc": 0.623265636618088,
+      "scorpion_hits10": 6.0,
+      "bindinggym_spearman": 0.6462233815720041,
+      "json_free": true,
+      "stability_median": 0.9939393939393938,
+      "stability_n": 45
+    },
+    {
+      "method": "STILL_v1",
+      "dev_auprc": 0.4455227741373253,
+      "stability": 0.9859995580218082,
+      "unseen_rescue": [
+        14,
+        20,
+        70.0
+      ],
+      "abg_auprc": 0.6320591601781489,
+      "scorpion_hits10": 4.0,
+      "bindinggym_spearman": 0.6108547666721327,
+      "json_free": true,
+      "stability_median": 0.9923520923520925,
+      "stability_n": 45
+    },
+    {
+      "method": "ipSAE_min",
+      "dev_auprc": 0.4254341251800768,
+      "stability": 0.9903561460060164,
+      "unseen_rescue": [
+        16,
+        20,
+        80.0
+      ],
+      "abg_auprc": 0.6321932882613737,
+      "scorpion_hits10": 3.0,
+      "bindinggym_spearman": 0.6227525812197313,
+      "json_free": true,
+      "stability_median": 0.9948620172706636,
+      "stability_n": 44
+    },
+    {
+      "method": "ipSAE_max",
+      "dev_auprc": 0.42152430242778505,
+      "stability": 0.9896293589460828,
+      "unseen_rescue": [
+        13,
+        20,
+        65.0
+      ],
+      "abg_auprc": 0.5680753030581447,
+      "scorpion_hits10": 5.0,
+      "bindinggym_spearman": 0.48297196014272853,
+      "json_free": true,
+      "stability_median": 0.9957613249403265,
+      "stability_n": 44
+    },
+    {
+      "method": "neg_min_pAE",
+      "dev_auprc": 0.45562041124983654,
+      "stability": 0.9101360143205367,
+      "unseen_rescue": [
+        16,
+        20,
+        80.0
+      ],
+      "abg_auprc": 0.5590495180219325,
+      "scorpion_hits10": 7.0,
+      "bindinggym_spearman": 0.7072256453582183,
+      "json_free": true,
+      "stability_median": 0.9800690770764243,
+      "stability_n": 45
+    },
+    {
+      "method": "ipTM",
+      "dev_auprc": 0.44759113264141265,
+      "stability": 1.0,
+      "unseen_rescue": [
+        13,
+        20,
+        65.0
+      ],
+      "abg_auprc": 0.5749228095262159,
+      "scorpion_hits10": 2.0,
+      "bindinggym_spearman": 0.4639723128363697,
+      "json_free": false,
+      "stability_median": 1.0,
+      "stability_n": 15
+    },
+    {
+      "method": "ranking_confidence",
+      "dev_auprc": 0.44317285513429966,
+      "stability": 1.0,
+      "unseen_rescue": [
+        15,
+        20,
+        75.0
+      ],
+      "abg_auprc": 0.6182114895576917,
+      "scorpion_hits10": 4.0,
+      "bindinggym_spearman": 0.41371313873934307,
+      "json_free": false,
+      "stability_median": 1.0,
+      "stability_n": 15
+    },
+    {
+      "method": "PyRosetta_ddG",
+      "dev_auprc": 0.3161503494093519,
+      "stability": 0.4378449981254655,
+      "unseen_rescue": [
+        1,
+        1,
+        100.0
+      ],
+      "abg_auprc": 0.6319126262959767,
+      "scorpion_hits10": NaN,
+      "bindinggym_spearman": null,
+      "json_free": true,
+      "stability_median": 0.40837066069428896,
+      "stability_n": 8
+    }
+  ],
+  "s8": {
+    "global_head": [
+      {
+        "set": "Dev",
+        "method": "ipLock",
+        "global": 0.9714040823966879,
+        "head": 0.876840512369497,
+        "n_global": 44,
+        "n_head": 44
+      },
+      {
+        "set": "Dev",
+        "method": "STILL_v2",
+        "global": 0.9463854239522587,
+        "head": 0.6346380657526169,
+        "n_global": 44,
+        "n_head": 44
+      },
+      {
+        "set": "ALL",
+        "method": "ipLock",
+        "global": 0.9862911632077251,
+        "head": 0.8755127225715461,
+        "n_global": 32,
+        "n_head": 32
+      },
+      {
+        "set": "ALL",
+        "method": "STILL_v2",
+        "global": 0.976848936550095,
+        "head": 0.6091673032849503,
+        "n_global": 32,
+        "n_head": 32
+      },
+      {
+        "set": "NON_ABG",
+        "method": "ipLock",
+        "global": 0.9871459813132895,
+        "head": 0.882051282051282,
+        "n_global": 24,
+        "n_head": 24
+      },
+      {
+        "set": "NON_ABG",
+        "method": "STILL_v2",
+        "global": 0.9774295290348809,
+        "head": 0.638961038961039,
+        "n_global": 24,
+        "n_head": 24
+      },
+      {
+        "set": "UNSEEN",
+        "method": "ipLock",
+        "global": 0.9885229190101236,
+        "head": 0.9227941176470589,
+        "n_global": 21,
+        "n_head": 21
+      },
+      {
+        "set": "UNSEEN",
+        "method": "STILL_v2",
+        "global": 0.9774735274194611,
+        "head": 0.6461420932009166,
+        "n_global": 21,
+        "n_head": 21
+      }
+    ],
+    "exclusive": [
+      {
+        "set": "Dev",
+        "method": "ipLock",
+        "comparator": "ipSAE_min",
+        "k": 5,
+        "a_only": 21,
+        "b_only": 15,
+        "shared": 63,
+        "ratio": 1.4,
+        "p": 0.4050322461407632
+      },
+      {
+        "set": "Dev",
+        "method": "ipLock",
+        "comparator": "ipSAE_min",
+        "k": 10,
+        "a_only": 27,
+        "b_only": 13,
+        "shared": 118,
+        "ratio": 2.076923076923077,
+        "p": 0.03847730828420026
+      },
+      {
+        "set": "Dev",
+        "method": "STILL_v2",
+        "comparator": "ipSAE_min",
+        "k": 5,
+        "a_only": 32,
+        "b_only": 31,
+        "shared": 47,
+        "ratio": 1.032258064516129,
+        "p": 1.0
+      },
+      {
+        "set": "Dev",
+        "method": "STILL_v2",
+        "comparator": "ipSAE_min",
+        "k": 10,
+        "a_only": 41,
+        "b_only": 31,
+        "shared": 100,
+        "ratio": 1.3225806451612903,
+        "p": 0.2887842804141049
+      },
+      {
+        "set": "ALL",
+        "method": "ipLock",
+        "comparator": "ipSAE_min",
+        "k": 5,
+        "a_only": 9,
+        "b_only": 6,
+        "shared": 34,
+        "ratio": 1.5,
+        "p": 0.6072387695312499
+      },
+      {
+        "set": "ALL",
+        "method": "ipLock",
+        "comparator": "ipSAE_min",
+        "k": 10,
+        "a_only": 16,
+        "b_only": 8,
+        "shared": 54,
+        "ratio": 2.0,
+        "p": 0.15158963203430176
+      },
+      {
+        "set": "ALL",
+        "method": "STILL_v2",
+        "comparator": "ipSAE_min",
+        "k": 5,
+        "a_only": 21,
+        "b_only": 15,
+        "shared": 25,
+        "ratio": 1.4,
+        "p": 0.4050322461407632
+      },
+      {
+        "set": "ALL",
+        "method": "STILL_v2",
+        "comparator": "ipSAE_min",
+        "k": 10,
+        "a_only": 28,
+        "b_only": 11,
+        "shared": 51,
+        "ratio": 2.5454545454545454,
+        "p": 0.009475304279476404
+      },
+      {
+        "set": "NON_ABG",
+        "method": "ipLock",
+        "comparator": "ipSAE_min",
+        "k": 5,
+        "a_only": 9,
+        "b_only": 5,
+        "shared": 17,
+        "ratio": 1.8,
+        "p": 0.4239501953125
+      },
+      {
+        "set": "NON_ABG",
+        "method": "ipLock",
+        "comparator": "ipSAE_min",
+        "k": 10,
+        "a_only": 16,
+        "b_only": 7,
+        "shared": 33,
+        "ratio": 2.2857142857142856,
+        "p": 0.0931396484375
+      },
+      {
+        "set": "NON_ABG",
+        "method": "STILL_v2",
+        "comparator": "ipSAE_min",
+        "k": 5,
+        "a_only": 20,
+        "b_only": 12,
+        "shared": 10,
+        "ratio": 1.6666666666666667,
+        "p": 0.21532714972272515
+      },
+      {
+        "set": "NON_ABG",
+        "method": "STILL_v2",
+        "comparator": "ipSAE_min",
+        "k": 10,
+        "a_only": 27,
+        "b_only": 10,
+        "shared": 30,
+        "ratio": 2.7,
+        "p": 0.007632078602910042
+      },
+      {
+        "set": "UNSEEN",
+        "method": "ipLock",
+        "comparator": "ipSAE_min",
+        "k": 5,
+        "a_only": 5,
+        "b_only": 2,
+        "shared": 15,
+        "ratio": 2.5,
+        "p": 0.453125
+      },
+      {
+        "set": "UNSEEN",
+        "method": "ipLock",
+        "comparator": "ipSAE_min",
+        "k": 10,
+        "a_only": 10,
+        "b_only": 2,
+        "shared": 28,
+        "ratio": 5.0,
+        "p": 0.03857421875
+      },
+      {
+        "set": "UNSEEN",
+        "method": "STILL_v2",
+        "comparator": "ipSAE_min",
+        "k": 5,
+        "a_only": 14,
+        "b_only": 8,
+        "shared": 9,
+        "ratio": 1.75,
+        "p": 0.28627872467041016
+      },
+      {
+        "set": "UNSEEN",
+        "method": "STILL_v2",
+        "comparator": "ipSAE_min",
+        "k": 10,
+        "a_only": 21,
+        "b_only": 5,
+        "shared": 25,
+        "ratio": 4.2,
+        "p": 0.002493917942047119
+      }
+    ],
+    "rescue": [
+      {
+        "set": "Dev",
+        "method": "ipLock",
+        "k1": [
+          18,
+          45
+        ],
+        "k3": [
+          32,
+          45
+        ],
+        "k5": [
+          34,
+          45
+        ],
+        "k10": [
+          39,
+          45
+        ]
+      },
+      {
+        "set": "Dev",
+        "method": "STILL_v2",
+        "k1": [
+          20,
+          45
+        ],
+        "k3": [
+          29,
+          45
+        ],
+        "k5": [
+          34,
+          45
+        ],
+        "k10": [
+          40,
+          45
+        ]
+      },
+      {
+        "set": "Dev",
+        "method": "STILL_v1",
+        "k1": [
+          26,
+          45
+        ],
+        "k3": [
+          34,
+          45
+        ],
+        "k5": [
+          36,
+          45
+        ],
+        "k10": [
+          38,
+          45
+        ]
+      },
+      {
+        "set": "Dev",
+        "method": "ipSAE_min",
+        "k1": [
+          17,
+          45
+        ],
+        "k3": [
+          31,
+          45
+        ],
+        "k5": [
+          32,
+          45
+        ],
+        "k10": [
+          38,
+          45
+        ]
+      },
+      {
+        "set": "Dev",
+        "method": "ipSAE_max",
+        "k1": [
+          19,
+          45
+        ],
+        "k3": [
+          29,
+          45
+        ],
+        "k5": [
+          31,
+          45
+        ],
+        "k10": [
+          39,
+          45
+        ]
+      },
+      {
+        "set": "Dev",
+        "method": "neg_min_pAE",
+        "k1": [
+          18,
+          45
+        ],
+        "k3": [
+          30,
+          45
+        ],
+        "k5": [
+          33,
+          45
+        ],
+        "k10": [
+          38,
+          45
+        ]
+      },
+      {
+        "set": "Dev",
+        "method": "ipTM",
+        "k1": [
+          7,
+          15
+        ],
+        "k3": [
+          11,
+          15
+        ],
+        "k5": [
+          13,
+          15
+        ],
+        "k10": [
+          14,
+          15
+        ]
+      },
+      {
+        "set": "Dev",
+        "method": "ranking_confidence",
+        "k1": [
+          7,
+          15
+        ],
+        "k3": [
+          11,
+          15
+        ],
+        "k5": [
+          12,
+          15
+        ],
+        "k10": [
+          14,
+          15
+        ]
+      },
+      {
+        "set": "ALL",
+        "method": "ipLock",
+        "k1": [
+          16,
+          38
+        ],
+        "k3": [
+          27,
+          38
+        ],
+        "k5": [
+          28,
+          38
+        ],
+        "k10": [
+          34,
+          38
+        ]
+      },
+      {
+        "set": "ALL",
+        "method": "STILL_v2",
+        "k1": [
+          18,
+          38
+        ],
+        "k3": [
+          26,
+          38
+        ],
+        "k5": [
+          29,
+          38
+        ],
+        "k10": [
+          34,
+          38
+        ]
+      },
+      {
+        "set": "ALL",
+        "method": "STILL_v1",
+        "k1": [
+          16,
+          38
+        ],
+        "k3": [
+          24,
+          38
+        ],
+        "k5": [
+          27,
+          38
+        ],
+        "k10": [
+          31,
+          38
+        ]
+      },
+      {
+        "set": "ALL",
+        "method": "ipSAE_min",
+        "k1": [
+          15,
+          38
+        ],
+        "k3": [
+          25,
+          38
+        ],
+        "k5": [
+          27,
+          38
+        ],
+        "k10": [
+          33,
+          38
+        ]
+      },
+      {
+        "set": "ALL",
+        "method": "ipSAE_max",
+        "k1": [
+          16,
+          38
+        ],
+        "k3": [
+          26,
+          38
+        ],
+        "k5": [
+          28,
+          38
+        ],
+        "k10": [
+          30,
+          38
+        ]
+      },
+      {
+        "set": "ALL",
+        "method": "neg_min_pAE",
+        "k1": [
+          13,
+          38
+        ],
+        "k3": [
+          19,
+          38
+        ],
+        "k5": [
+          27,
+          38
+        ],
+        "k10": [
+          33,
+          38
+        ]
+      },
+      {
+        "set": "ALL",
+        "method": "ipTM",
+        "k1": [
+          13,
+          38
+        ],
+        "k3": [
+          25,
+          38
+        ],
+        "k5": [
+          26,
+          38
+        ],
+        "k10": [
+          30,
+          38
+        ]
+      },
+      {
+        "set": "ALL",
+        "method": "ranking_confidence",
+        "k1": [
+          16,
+          38
+        ],
+        "k3": [
+          24,
+          38
+        ],
+        "k5": [
+          26,
+          38
+        ],
+        "k10": [
+          32,
+          38
+        ]
+      },
+      {
+        "set": "NON_ABG",
+        "method": "ipLock",
+        "k1": [
+          6,
+          23
+        ],
+        "k3": [
+          12,
+          23
+        ],
+        "k5": [
+          13,
+          23
+        ],
+        "k10": [
+          19,
+          23
+        ]
+      },
+      {
+        "set": "NON_ABG",
+        "method": "STILL_v2",
+        "k1": [
+          7,
+          23
+        ],
+        "k3": [
+          11,
+          23
+        ],
+        "k5": [
+          14,
+          23
+        ],
+        "k10": [
+          19,
+          23
+        ]
+      },
+      {
+        "set": "NON_ABG",
+        "method": "STILL_v1",
+        "k1": [
+          5,
+          23
+        ],
+        "k3": [
+          9,
+          23
+        ],
+        "k5": [
+          12,
+          23
+        ],
+        "k10": [
+          16,
+          23
+        ]
+      },
+      {
+        "set": "NON_ABG",
+        "method": "ipSAE_min",
+        "k1": [
+          4,
+          23
+        ],
+        "k3": [
+          10,
+          23
+        ],
+        "k5": [
+          12,
+          23
+        ],
+        "k10": [
+          18,
+          23
+        ]
+      },
+      {
+        "set": "NON_ABG",
+        "method": "ipSAE_max",
+        "k1": [
+          6,
+          23
+        ],
+        "k3": [
+          12,
+          23
+        ],
+        "k5": [
+          13,
+          23
+        ],
+        "k10": [
+          15,
+          23
+        ]
+      },
+      {
+        "set": "NON_ABG",
+        "method": "neg_min_pAE",
+        "k1": [
+          4,
+          23
+        ],
+        "k3": [
+          6,
+          23
+        ],
+        "k5": [
+          12,
+          23
+        ],
+        "k10": [
+          18,
+          23
+        ]
+      },
+      {
+        "set": "NON_ABG",
+        "method": "ipTM",
+        "k1": [
+          3,
+          23
+        ],
+        "k3": [
+          11,
+          23
+        ],
+        "k5": [
+          11,
+          23
+        ],
+        "k10": [
+          15,
+          23
+        ]
+      },
+      {
+        "set": "NON_ABG",
+        "method": "ranking_confidence",
+        "k1": [
+          5,
+          23
+        ],
+        "k3": [
+          10,
+          23
+        ],
+        "k5": [
+          11,
+          23
+        ],
+        "k10": [
+          17,
+          23
+        ]
+      },
+      {
+        "set": "UNSEEN",
+        "method": "ipLock",
+        "k1": [
+          5,
+          20
+        ],
+        "k3": [
+          10,
+          20
+        ],
+        "k5": [
+          11,
+          20
+        ],
+        "k10": [
+          17,
+          20
+        ]
+      },
+      {
+        "set": "UNSEEN",
+        "method": "STILL_v2",
+        "k1": [
+          5,
+          20
+        ],
+        "k3": [
+          9,
+          20
+        ],
+        "k5": [
+          12,
+          20
+        ],
+        "k10": [
+          17,
+          20
+        ]
+      },
+      {
+        "set": "UNSEEN",
+        "method": "STILL_v1",
+        "k1": [
+          4,
+          20
+        ],
+        "k3": [
+          8,
+          20
+        ],
+        "k5": [
+          10,
+          20
+        ],
+        "k10": [
+          14,
+          20
+        ]
+      },
+      {
+        "set": "UNSEEN",
+        "method": "ipSAE_min",
+        "k1": [
+          3,
+          20
+        ],
+        "k3": [
+          8,
+          20
+        ],
+        "k5": [
+          10,
+          20
+        ],
+        "k10": [
+          16,
+          20
+        ]
+      },
+      {
+        "set": "UNSEEN",
+        "method": "ipSAE_max",
+        "k1": [
+          4,
+          20
+        ],
+        "k3": [
+          10,
+          20
+        ],
+        "k5": [
+          11,
+          20
+        ],
+        "k10": [
+          13,
+          20
+        ]
+      },
+      {
+        "set": "UNSEEN",
+        "method": "neg_min_pAE",
+        "k1": [
+          4,
+          20
+        ],
+        "k3": [
+          6,
+          20
+        ],
+        "k5": [
+          11,
+          20
+        ],
+        "k10": [
+          16,
+          20
+        ]
+      },
+      {
+        "set": "UNSEEN",
+        "method": "ipTM",
+        "k1": [
+          2,
+          20
+        ],
+        "k3": [
+          10,
+          20
+        ],
+        "k5": [
+          10,
+          20
+        ],
+        "k10": [
+          13,
+          20
+        ]
+      },
+      {
+        "set": "UNSEEN",
+        "method": "ranking_confidence",
+        "k1": [
+          4,
+          20
+        ],
+        "k3": [
+          9,
+          20
+        ],
+        "k5": [
+          10,
+          20
+        ],
+        "k10": [
+          15,
+          20
+        ]
+      }
+    ],
+    "budget": [
+      {
+        "set": "Dev",
+        "method": "ipLock",
+        "target_hits10": 138,
+        "min_k": 9,
+        "saving_pct": 10
+      },
+      {
+        "set": "Dev",
+        "method": "STILL_v2",
+        "target_hits10": 138,
+        "min_k": 10,
+        "saving_pct": 0
+      },
+      {
+        "set": "Dev",
+        "method": "STILL_v1",
+        "target_hits10": 138,
+        "min_k": 10,
+        "saving_pct": 0
+      },
+      {
+        "set": "Dev",
+        "method": "ipSAE_min",
+        "target_hits10": 138,
+        "min_k": 10,
+        "saving_pct": 0
+      },
+      {
+        "set": "Dev",
+        "method": "ipSAE_max",
+        "target_hits10": 138,
+        "min_k": 10,
+        "saving_pct": 0
+      },
+      {
+        "set": "Dev",
+        "method": "neg_min_pAE",
+        "target_hits10": 138,
+        "min_k": 10,
+        "saving_pct": 0
+      },
+      {
+        "set": "Dev",
+        "method": "ipTM",
+        "target_hits10": 138,
+        "min_k": null,
+        "saving_pct": null
+      },
+      {
+        "set": "Dev",
+        "method": "ranking_confidence",
+        "target_hits10": 138,
+        "min_k": null,
+        "saving_pct": null
+      },
+      {
+        "set": "ALL",
+        "method": "ipLock",
+        "target_hits10": 79,
+        "min_k": 9,
+        "saving_pct": 10
+      },
+      {
+        "set": "ALL",
+        "method": "STILL_v2",
+        "target_hits10": 79,
+        "min_k": 8,
+        "saving_pct": 20
+      },
+      {
+        "set": "ALL",
+        "method": "STILL_v1",
+        "target_hits10": 79,
+        "min_k": 11,
+        "saving_pct": -10
+      },
+      {
+        "set": "ALL",
+        "method": "ipSAE_min",
+        "target_hits10": 79,
+        "min_k": 10,
+        "saving_pct": 0
+      },
+      {
+        "set": "ALL",
+        "method": "ipSAE_max",
+        "target_hits10": 79,
+        "min_k": 9,
+        "saving_pct": 10
+      },
+      {
+        "set": "ALL",
+        "method": "neg_min_pAE",
+        "target_hits10": 79,
+        "min_k": 9,
+        "saving_pct": 10
+      },
+      {
+        "set": "ALL",
+        "method": "ipTM",
+        "target_hits10": 79,
+        "min_k": 9,
+        "saving_pct": 10
+      },
+      {
+        "set": "ALL",
+        "method": "ranking_confidence",
+        "target_hits10": 79,
+        "min_k": 9,
+        "saving_pct": 10
+      },
+      {
+        "set": "NON_ABG",
+        "method": "ipLock",
+        "target_hits10": 40,
+        "min_k": 8,
+        "saving_pct": 20
+      },
+      {
+        "set": "NON_ABG",
+        "method": "STILL_v2",
+        "target_hits10": 40,
+        "min_k": 7,
+        "saving_pct": 30
+      },
+      {
+        "set": "NON_ABG",
+        "method": "STILL_v1",
+        "target_hits10": 40,
+        "min_k": 10,
+        "saving_pct": 0
+      },
+      {
+        "set": "NON_ABG",
+        "method": "ipSAE_min",
+        "target_hits10": 40,
+        "min_k": 10,
+        "saving_pct": 0
+      },
+      {
+        "set": "NON_ABG",
+        "method": "ipSAE_max",
+        "target_hits10": 40,
+        "min_k": 8,
+        "saving_pct": 20
+      },
+      {
+        "set": "NON_ABG",
+        "method": "neg_min_pAE",
+        "target_hits10": 40,
+        "min_k": 9,
+        "saving_pct": 10
+      },
+      {
+        "set": "NON_ABG",
+        "method": "ipTM",
+        "target_hits10": 40,
+        "min_k": 9,
+        "saving_pct": 10
+      },
+      {
+        "set": "NON_ABG",
+        "method": "ranking_confidence",
+        "target_hits10": 40,
+        "min_k": 9,
+        "saving_pct": 10
+      },
+      {
+        "set": "UNSEEN",
+        "method": "ipLock",
+        "target_hits10": 30,
+        "min_k": 8,
+        "saving_pct": 20
+      },
+      {
+        "set": "UNSEEN",
+        "method": "STILL_v2",
+        "target_hits10": 30,
+        "min_k": 7,
+        "saving_pct": 30
+      },
+      {
+        "set": "UNSEEN",
+        "method": "STILL_v1",
+        "target_hits10": 30,
+        "min_k": 10,
+        "saving_pct": 0
+      },
+      {
+        "set": "UNSEEN",
+        "method": "ipSAE_min",
+        "target_hits10": 30,
+        "min_k": 10,
+        "saving_pct": 0
+      },
+      {
+        "set": "UNSEEN",
+        "method": "ipSAE_max",
+        "target_hits10": 30,
+        "min_k": 8,
+        "saving_pct": 20
+      },
+      {
+        "set": "UNSEEN",
+        "method": "neg_min_pAE",
+        "target_hits10": 30,
+        "min_k": 8,
+        "saving_pct": 20
+      },
+      {
+        "set": "UNSEEN",
+        "method": "ipTM",
+        "target_hits10": 30,
+        "min_k": 8,
+        "saving_pct": 20
+      },
+      {
+        "set": "UNSEEN",
+        "method": "ranking_confidence",
+        "target_hits10": 30,
+        "min_k": 9,
+        "saving_pct": 10
+      }
+    ]
+  },
+  "timing": {
+    "n": 100,
+    "mean_ms": 6.675689002149738,
+    "median_ms": 3.5845500242430717,
+    "p95_ms": 19.419969996670254,
+    "max_ms": 89.27609998499975,
+    "min_ms": 1.6073000151664019,
+    "rss_mb": null,
+    "formats": {
+      "npz": 88,
+      "json": 12
+    },
+    "skipped": 4
+  },
+  "abg_mixed_groups": 8
+}
